@@ -5,7 +5,7 @@ USE Doan1;
 GO
 CREATE TABLE tb_Role (
     RoleId INT IDENTITY(1,1) NOT NULL PRIMARY KEY,
-    RoleName NVARCHAR(50) NULL,       -- Tên vai trò (Admin, Bác sĩ, Bệnh nhân, Lễ tân)
+    RoleName NVARCHAR(50) NULL,       
     Description NVARCHAR(100) NULL
 );
 
